@@ -31,9 +31,7 @@
 "ACCOUNT_EDIT_USERNAME_GOLD_CHECKMARK_CONFIRMATION_MESSAGE" = "Changing your username will result in your checkmark and/or affiliation badge being removed.";
 "ACCOUNT_EDIT_USERNAME_GOLD_CHECKMARK_CONFIRMATION_TITLE" = "Heads up";
 "ACCOUNT_FOLLOW_LIMIT_ERROR_MESSAGE" = "You are unable to follow more people at this time.";
-"ACCOUNT_NOTIFICATIONS_SETTING_OPTION_SUBTITLE_MULTISELECT" = "Get notifications for the content you care about.";
 "ACCOUNT_NOTIFICATIONS_SETTING_OPTION_TITLE" = "Account notifications";
-"ACCOUNT_NOTIFICATIONS_SETTING_OPTION_TITLE_NEW_MULTISELECT" = "Be the first to know";
 "ACCOUNT_SETTINGS_ACCOUNT_SECTION_HEADER" = "Login and security";
 "ACCOUNT_SETTINGS_ACCOUNT_SECTION_LABEL" = "Account";
 "ACCOUNT_SETTINGS_APPS_AND_SESSIONS_LABEL" = "Apps and sessions";
@@ -61,8 +59,6 @@
 "ACTIVITY_HISTORY_VIDEO_EMPTY_MESSAGE_SHORT" = "Videos you watch will show here";
 "ACTIVITY_SETTINGS_BUTTON_ACCESSIBILITY_LABEL" = "Notifications settings";
 "ADDITIONAL_ACCOUNT_ADD_AN_ACCOUNT_LABEL" = "Add an account";
-"ADDITIONAL_ACCOUNT_ADD_LABEL" = "Add an existing account";
-"ADDITIONAL_ACCOUNT_NEW_LABEL" = "Create a new account";
 "ADDRESS_BOOK_CONTACTS_SYNCED_LABEL" = "Your contacts are synced";
 "ADDRESS_BOOK_FETCH_ERROR_LABEL" = "Looks like there was an error while trying to connect your address book.";
 "ADDRESS_BOOK_FETCH_RETRY_ACTION_LABEL" = "Please try again";
@@ -884,7 +880,6 @@
 "DEVICE_FOLLOW_FIX_SETTINGS_ALERT_TITLE" = "Turn notification settings on";
 "DEVICE_FOLLOW_NO_FOLLOWED_CELL_TITLE" = "You haven’t selected anyone.";
 "DEVICE_FOLLOW_ON_DESCRIPTION" = "Get post notifications from people you follow by choosing “Turn on notifications” from their profile. This includes any SMS post notifications you already receive.";
-"DEVICE_FOLLOW_SETTING_OPTION_TITLE_ALL" = "All";
 "DEV_TOOLS_FLOATING_BUTTON_ACCESSIBILITY_HINT" = "Opens Dev Tools";
 "DEV_TOOLS_FLOATING_BUTTON_ACCESSIBILITY_LABEL" = "Dev Tools";
 "DEV_TOOLS_VIEW_CLOSE_BUTTON_ACCESSIBILITY_LABEL" = "Close";
@@ -1387,10 +1382,8 @@
 "LIVE_EVENT_UP_NEXT_LABEL" = "Up next";
 "LIVE_EVENT_UP_NEXT_VIDEO_FROM_USER_ACCESSIBILITY_LABEL" = "Next video from %@";
 "LIVE_FOLLOW_SETTING_OPTION_TITLE_ALL" = "All posts";
-"LIVE_FOLLOW_SETTING_OPTION_TITLE_ALL_NEW" = "Posts";
 "LIVE_FOLLOW_SETTING_OPTION_TITLE_EXCLUSIVE_NOTIFICATIONS" = "Subscriber only posts";
 "LIVE_FOLLOW_SETTING_OPTION_TITLE_LIVE_ONLY" = "Only posts with live video";
-"LIVE_FOLLOW_SETTING_OPTION_TITLE_LIVE_ONLY_NEW" = "Live video";
 "LIVE_FOLLOW_SETTING_OPTION_TITLE_NONE" = "None";
 "LIVE_GAME_OPEN_ACTION" = "Open game";
 "LIVE_GAME_PLAYING_BADGE_LABEL" = "Playing";
@@ -2281,7 +2274,7 @@
 "SELECT_VIDEO_QUALITY_TOOLTIP_LABEL" = "Select quality of uploaded video";
 "SEND_DIRECT_MESSAGE_ACTION_LABEL" = "Send message in Chat";
 "SENSITIVE_CONTENT_ONBOARDING_PROMPT_CANCEL_BUTTON" = "Not now";
-"SENSITIVE_CONTENT_ONBOARDING_PROMPT_CONFIRM_BUTTON" = "Enable";
+"SENSITIVE_CONTENT_ONBOARDING_PROMPT_CONFIRM_BUTTON" = "Update";
 "SENSITIVE_CONTENT_ONBOARDING_PROMPT_MESSAGE" = "You can update your settings to see media that may contain sensitive content.";
 "SENSITIVE_CONTENT_ONBOARDING_PROMPT_TITLE" = "Sensitive content disabled";
 "SENSITIVE_CONTENT_STATUS_INTERSTITIAL_TITLE" = "This post might include sensitive content.";
@@ -2618,6 +2611,7 @@
 "SUBSCRIPTION_PREMIUM_PROFILE_CUSTOMIZATION_SETTING_DETAIL" = "Manage your public-facing profile appearance.";
 "SUBSCRIPTION_PREMIUM_TEXT" = "Premium";
 "SUBSCRIPTION_PREMIUM_UPSELL_FREE_TRIALS_DASH" = "Free trials";
+"SUBSCRIPTION_PREMIUM_UPSELL_LIMITED_OFFER_DASH" = "Offer";
 "SUBSCRIPTION_PREMIUM_UPSELL_PERCENTAGE_OFF_DASH" = "%d%% off";
 "SUBSCRIPTION_PREMIUM_UPSELL_PERCENTAGE_OFF_DASH_ENDS_TONIGHT" = "Ends tonight";
 "SUBSCRIPTION_SETTINGS_DESCRIPTION" = "Manage your subscription features including Undo post timing.";
@@ -3341,6 +3335,7 @@
 "VOICE_ROOM_SPACEBAR_LISTENLIVE_MESSAGE" = "Listen Live";
 "VOICE_ROOM_SPACEBAR_PLUSTWEETS_MESSAGE" = "%1$@+ posts about this Space";
 "VOICE_ROOM_SPACEBAR_SHAREDTWEET_MESSAGE" = "%1$@ shared a post here";
+"VOICE_ROOM_SPACEBAR_WATCHLIVE_MESSAGE" = "Watch Live";
 "VOICE_ROOM_SPEAKERS_BLOCKED_DISCLAIMER" = "You have blocked %lu people who are speaking";
 "VOICE_ROOM_SPEAKER_REMOVE_CONFIRMATION_ALERT_BUTTON" = "Yes, remove";
 "VOICE_ROOM_SPEAKER_REMOVE_CONFIRMATION_ALERT_MESSAGE" = "%@ will remain in the Space, but will no longer be a speaker. You can add them as a speaker again later.";
@@ -3462,6 +3457,10 @@
 "WHO_TO_FOLLOW_LABEL" = "Who to follow";
 "WITHHELD_TWEET_UNDO_BUTTON_ACCESSIBILITY_HINT" = "Undoes this repost.";
 "WITHHELD_TWEET_UNDO_BUTTON_LABEL" = "Undo";
+"XCALL_CONTACT_CARD_CALL_ROW_TITLE" = "Call on X";
+"XCALL_CONTACT_CARD_PROMPT_BODY" = "People you call on X are added to your Contacts with their name, photo and X Number, so you can see who’s calling and call them back from your Phone app.\n\nX adds only the people you call and never reads your other contacts. You can remove them anytime in Contacts.";
+"XCALL_CONTACT_CARD_PROMPT_TITLE" = "Add people you call to Contacts";
+"XCALL_CONTACT_CARD_X_NUMBER_LABEL" = "X Number";
 "XLINK_RELOAD_ACTION_LABEL" = "Reload";
 "YOUTUBE_INLINE_VIDEO_PLAYBACK_SETTINGS_DETAIL_FORMAT" = "When turned on, allows YouTube to play videos automatically in your timeline as well as collect data about your interaction with its videos subject to its <a href=\"%1$@\">Terms of Service</a> and <a href=\"%2$@\">Privacy Policy</a>. When turned off, you can only watch videos in the YouTube app or mobile website.";
 "YOUTUBE_NATIVE_VIDEO_PLAYBACK_SETTINGS_TITLE" = "Allow videos from YouTube to play inline";

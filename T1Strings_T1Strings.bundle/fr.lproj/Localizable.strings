@@ -31,9 +31,7 @@
 "ACCOUNT_EDIT_USERNAME_GOLD_CHECKMARK_CONFIRMATION_MESSAGE" = "Si vous changez de nom d'utilisateur, votre coche et/ou votre badge d'affiliation seront supprimés.";
 "ACCOUNT_EDIT_USERNAME_GOLD_CHECKMARK_CONFIRMATION_TITLE" = "Attention";
 "ACCOUNT_FOLLOW_LIMIT_ERROR_MESSAGE" = "Vous ne pouvez pas suivre d'autres personnes pour le moment.";
-"ACCOUNT_NOTIFICATIONS_SETTING_OPTION_SUBTITLE_MULTISELECT" = "Recevez des notifications au sujet des contenus qui vous intéressent.";
 "ACCOUNT_NOTIFICATIONS_SETTING_OPTION_TITLE" = "Notifications du compte";
-"ACCOUNT_NOTIFICATIONS_SETTING_OPTION_TITLE_NEW_MULTISELECT" = "Soyez le premier ou la première à savoir";
 "ACCOUNT_SETTINGS_ACCOUNT_SECTION_HEADER" = "Connexion et sécurité";
 "ACCOUNT_SETTINGS_ACCOUNT_SECTION_LABEL" = "Compte";
 "ACCOUNT_SETTINGS_APPS_AND_SESSIONS_LABEL" = "Applications et sessions";
@@ -60,8 +58,6 @@
 "ACTIVITY_HISTORY_VIDEO_EMPTY_MESSAGE_SHORT" = "Les vidéos que vous regardez s'affichent ici";
 "ACTIVITY_SETTINGS_BUTTON_ACCESSIBILITY_LABEL" = "Paramètres de notification";
 "ADDITIONAL_ACCOUNT_ADD_AN_ACCOUNT_LABEL" = "Ajouter un compte";
-"ADDITIONAL_ACCOUNT_ADD_LABEL" = "Ajouter un compte existant";
-"ADDITIONAL_ACCOUNT_NEW_LABEL" = "Créer un compte";
 "ADDRESS_BOOK_CONTACTS_SYNCED_LABEL" = "Vos contacts sont synchronisés.";
 "ADDRESS_BOOK_FETCH_ERROR_LABEL" = "Il semblerait qu'il y ait eu une erreur lors de la connexion à votre carnet d'adresses.";
 "ADDRESS_BOOK_FETCH_RETRY_ACTION_LABEL" = "Veuillez réessayer";
@@ -877,7 +873,6 @@
 "DEVICE_FOLLOW_FIX_SETTINGS_ALERT_TITLE" = "Activer les paramètres de notification";
 "DEVICE_FOLLOW_NO_FOLLOWED_CELL_TITLE" = "Vous n'avez sélectionné personne.";
 "DEVICE_FOLLOW_ON_DESCRIPTION" = "Recevez des notifications lorsque des personnes que vous suivez postent en choisissant Activer les notifications sur leur profil. Ces notifications comprennent celles que vous recevez déjà par SMS.";
-"DEVICE_FOLLOW_SETTING_OPTION_TITLE_ALL" = "Toutes";
 "DEV_TOOLS_FLOATING_BUTTON_ACCESSIBILITY_HINT" = "Ouvre les outils de développement";
 "DEV_TOOLS_FLOATING_BUTTON_ACCESSIBILITY_LABEL" = "Outils de développement";
 "DEV_TOOLS_VIEW_CLOSE_BUTTON_ACCESSIBILITY_LABEL" = "Fermer";
@@ -1361,10 +1356,8 @@
 "LIVE_EVENT_UP_NEXT_LABEL" = "À suivre";
 "LIVE_EVENT_UP_NEXT_VIDEO_FROM_USER_ACCESSIBILITY_LABEL" = "Vidéo suivante de %@";
 "LIVE_FOLLOW_SETTING_OPTION_TITLE_ALL" = "Tous les posts";
-"LIVE_FOLLOW_SETTING_OPTION_TITLE_ALL_NEW" = "Posts";
 "LIVE_FOLLOW_SETTING_OPTION_TITLE_EXCLUSIVE_NOTIFICATIONS" = "Posts réservés aux Souscripteurs";
 "LIVE_FOLLOW_SETTING_OPTION_TITLE_LIVE_ONLY" = "Seulement les posts avec vidéo en direct";
-"LIVE_FOLLOW_SETTING_OPTION_TITLE_LIVE_ONLY_NEW" = "Vidéo en direct";
 "LIVE_FOLLOW_SETTING_OPTION_TITLE_NONE" = "Aucune";
 "LIVE_GAME_OPEN_ACTION" = "Ouvrir le jeu";
 "LIVE_GAME_PLAYING_BADGE_LABEL" = "Lecture";
@@ -2749,7 +2742,7 @@
 "TWEET_DEAMPLIFICATION_TRANSPARENCY_SECOND_REPLIES_SECTION_CURSOR_TITLE_TEXT" = "Autres réponses";
 "TWEET_DEAMPLIFICATION_TRANSPARENCY_THIRD_REPLIES_SECTION_CURSOR_TITLE_TEXT" = "Voir plus de réponses";
 "TWEET_DETAIL_EDIT_HISTORY_ACCESSIBILITY_HINT" = "Ouvre l'historique des modifications";
-"TWEET_DETAIL_REPLY_VIEW_TITLE" = "Répondre";
+"TWEET_DETAIL_REPLY_VIEW_TITLE" = "Réponse";
 "TWEET_DETAIL_SELF_THREAD_VIEW_TITLE" = "Discussion";
 "TWEET_DETAIL_SELF_THREAD_VIEW_TITLE_ACCESSIBILITY_LABEL_FORMAT_WITH_AUTHOR" = "Discussion de %@";
 "TWEET_DETAIL_VIEW_COUNT_ACCESSIBILITY_HINT" = "Ouvre les statistiques";
