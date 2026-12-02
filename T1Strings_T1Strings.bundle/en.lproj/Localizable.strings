@@ -320,7 +320,6 @@
 "BRANDED_LIKES_PREVIEW_ERROR_SAMPLE_TWEET_FAILED_TEXT" = "Failed to show a sample post";
 "BRANDED_LIKES_PREVIEW_REDUCE_MOTION_WARNING_LABEL" = "Turn off Reduce Motion in Accessibility Settings to preview your Branded Like.";
 "BRANDED_LIKES_PREVIEW_TWEET_PREVIEW_SECTION_TITLE" = "Post Preview";
-"BROADCAST_CARD_ACCESSIBILITY_HINT" = "Opens the broadcast";
 "BROADCAST_COHOSTS_ANSWER_FAILED_TOAST" = "Something went wrong. Try again.";
 "BROADCAST_COHOSTS_FACES_ACCESSIBILITY_HINT" = "Shows everyone live on this broadcast";
 "BROADCAST_COHOSTS_GUEST_HANDLE_FORMAT" = "%@ · Guest";
@@ -333,6 +332,7 @@
 "BROADCAST_COHOSTS_JOIN_TRAY_TITLE_FORMAT" = "Go live with %@?";
 "BROADCAST_COHOSTS_LEAVE_BUTTON_TITLE" = "Leave";
 "BROADCAST_COHOSTS_LEAVE_TRAY_BODY_FORMAT" = "You’ll stop showing as live with %@, and your avatar goes back to normal.";
+"BROADCAST_COHOSTS_LEAVE_TRAY_OFF_AIR_BODY_FORMAT" = "%@ won’t be able to bring you back on air.";
 "BROADCAST_COHOSTS_LEAVE_TRAY_TITLE_FORMAT" = "Leave %@’s live?";
 "BROADCAST_COHOSTS_LEFT_TOAST_FORMAT" = "You left %@’s live";
 "BROADCAST_COHOSTS_LIVE_NOW_TITLE" = "Live now";
@@ -360,7 +360,6 @@
 "BROADCAST_SCHEDULED_COUNTDOWN_MINUTES" = "MIN";
 "BROADCAST_SCHEDULED_COUNTDOWN_SECONDS" = "SEC";
 "BROADCAST_SHARE_BROADCAST" = "Share Broadcast";
-"BROADCAST_UNAVAILABLE_ENDED" = "This broadcast has ended.";
 "BROADCAST_UNAVAILABLE_GEOBLOCKED" = "This broadcast is not available in your location.";
 "BUG_REPORT_ATTACH_SCREENSHOT_SWITCH_LABEL_TEXT" = "Attach screenshot";
 "BUG_REPORT_ATTACH_SCREENSHOT_SWITCH_OFF_ALERT_MESSAGE" = "Attaching a screenshot could play an important role in the resolution of this bug. Unless it includes sensitive information, it is recommended to attach it.";
@@ -380,12 +379,9 @@
 "CAMERA_USE_PHOTO_BUTTON_LABEL" = "Use photo";
 "CAMERA_USE_VIDEO_BUTTON_LABEL" = "Use video";
 "CANCEL_ACTION_ACCESSIBILITY_LABEL" = "Cancel";
-"CARD_BROADCAST_INVITED_TO_JOIN" = "invited you to broadcast with them";
-"CARD_BROADCAST_INVITED_TO_JOIN_CTA_LABEL" = "View";
 "CARD_BROADCAST_SCHEDULED_TIME_FORMAT" = "Starting %@";
 "CARD_BROADCAST_STATE_ENDED_ACCESSIBILITY_LABEL_FORMAT" = "Broadcast has ended with %@ viewers";
 "CARD_BROADCAST_STATE_LIVE_ACCESSIBILITY_LABEL_FORMAT" = "Broadcast is live with %@ viewers";
-"CARD_BROADCAST_TITLE_ACCESSIBILITY_LABEL_FORMAT" = "Broadcast title: %@";
 "CARD_CTA_GET_APP" = "Get the app";
 "CARD_CTA_GET_APP_FORMAT" = "Get the %@ app";
 "CARD_CTA_OPEN_IN_APP" = "Open in app";
@@ -1384,7 +1380,6 @@
 "LIVE_VIDEO_BADGE_ACCESSIBILITY_LABEL" = "Live now";
 "LIVE_VIDEO_BADGE_LABEL" = "LIVE";
 "LIVE_VIDEO_BADGE_SEPARATOR" = " ⋅ ";
-"LIVE_VIDEO_CARD_ACCESSIBILITY_HINT" = "Opens the Live Video";
 "LIVE_VIDEO_EMPTY_TITLE_FORMAT" = "%@ is LIVE";
 "LIVE_VIDEO_OPEN_ACTION" = "Open Live Video";
 "LOADING_LABEL" = "Loading";
@@ -1764,7 +1759,6 @@
 "PERFORMANCE_HUD_FLOATING_BUTTON_ACCESSIBILITY_HINT" = "Shows menu of performance options";
 "PERFORMANCE_HUD_FLOATING_BUTTON_ACCESSIBILITY_LABEL" = "Performance HUD";
 "PERFORM_SEARCH_HASHTAG_FORMAT" = "Search %@";
-"PERISCOPE_CARD_BROADCAST_NOT_FOUND_LABEL" = "This broadcast is not available.";
 "PERSONALIZATION_SETTINGS_ADS_PERSONALIZATION_TITLE" = "Personalized ads";
 "PERSONALIZATION_SETTINGS_GROK_DELETE_CONVO_HISTORY_BUTTON_TITLE" = "Delete conversation history";
 "PERSONALIZATION_SETTINGS_YOUR_TWITTER_DATA_TITLE" = "See your X data";
