@@ -2,7 +2,6 @@
 "ABOUT_PROFILE_MODULE_LOCATION_TITLE" = "Location";
 "ABOUT_PROFILE_MODULE_OPEN_IN_APPLE_MAPS_TEXT" = "Open in Apple Maps";
 "ABOUT_PROFILE_MODULE_OPEN_IN_GOOGLE_MAPS_TEXT" = "Open in Google Maps";
-"ACCESSIBILITY_LABEL_IMMERSIVE_VIDEO_CARD_CREATE_BUTTON" = "Create post";
 "ACCESSIBILITY_LABEL_IMMERSIVE_VIDEO_CARD_FILL_SCREEN_BUTTON" = "Fill screen";
 "ACCESSIBILITY_LABEL_IMMERSIVE_VIDEO_CARD_FIT_TO_SCREEN_BUTTON" = "Fit to screen";
 "ACCOUNTS_LIST_TITLE" = "Accounts";
@@ -321,14 +320,12 @@
 "BRANDED_LIKES_PREVIEW_REDUCE_MOTION_WARNING_LABEL" = "Turn off Reduce Motion in Accessibility Settings to preview your Branded Like.";
 "BRANDED_LIKES_PREVIEW_TWEET_PREVIEW_SECTION_TITLE" = "Post Preview";
 "BROADCAST_COHOSTS_ANSWER_FAILED_TOAST" = "Something went wrong. Try again.";
+"BROADCAST_COHOSTS_CAN_BRING_ON_AIR_TOAST_FORMAT" = "%@ can now bring you on air";
 "BROADCAST_COHOSTS_FACES_ACCESSIBILITY_HINT" = "Shows everyone live on this broadcast";
 "BROADCAST_COHOSTS_GUEST_HANDLE_FORMAT" = "%@ · Guest";
 "BROADCAST_COHOSTS_HOST_HANDLE_FORMAT" = "%@ · Host";
 "BROADCAST_COHOSTS_JOIN_BUTTON_TITLE" = "Join";
-"BROADCAST_COHOSTS_JOIN_TRAY_AVATAR_ROW_FORMAT" = "Your avatar shows you’re live with %@";
-"BROADCAST_COHOSTS_JOIN_TRAY_BODY_FORMAT" = "%1$@ invited you to show as live on %2$@. You can stop at any time.";
-"BROADCAST_COHOSTS_JOIN_TRAY_BODY_UNTITLED_FORMAT" = "%@ invited you to show as live on their broadcast. You can stop at any time.";
-"BROADCAST_COHOSTS_JOIN_TRAY_NOTIFICATION_ROW" = "Your followers get a notification";
+"BROADCAST_COHOSTS_JOIN_TRAY_ON_AIR_BODY_FORMAT" = "When %@ brings you on air, your avatar will indicate that you’re a guest on their livestream.";
 "BROADCAST_COHOSTS_JOIN_TRAY_TITLE_FORMAT" = "Go live with %@?";
 "BROADCAST_COHOSTS_LEAVE_BUTTON_TITLE" = "Leave";
 "BROADCAST_COHOSTS_LEAVE_TRAY_BODY_FORMAT" = "You’ll stop showing as live with %@, and your avatar goes back to normal.";
@@ -336,10 +333,9 @@
 "BROADCAST_COHOSTS_LEAVE_TRAY_TITLE_FORMAT" = "Leave %@’s live?";
 "BROADCAST_COHOSTS_LEFT_TOAST_FORMAT" = "You left %@’s live";
 "BROADCAST_COHOSTS_LIVE_NOW_TITLE" = "Live now";
-"BROADCAST_COHOSTS_LIVE_TOAST_FORMAT" = "You’re live with %@";
+"BROADCAST_COHOSTS_LIVE_TOAST_FORMAT" = "You’re on air with %@";
 "BROADCAST_COHOSTS_NOT_NOW_BUTTON_TITLE" = "Not now";
-"BROADCAST_COHOSTS_READY_TOAST" = "You’re ready to go on air";
-"BROADCAST_COHOSTS_WAITING_LINE_FORMAT" = "%@ will bring you on air";
+"BROADCAST_COHOSTS_OFF_AIR_TOAST_FORMAT" = "%@ took you off air";
 "BROADCAST_COPYRIGHT_VIOLATION_NOTICE" = "Broadcast not available due to a copyright claim.";
 "BROADCAST_COPYRIGHT_VIOLATION_NOTICE_TYPE_1" = "The media has been disabled due to a copyright claim.";
 "BROADCAST_COPYRIGHT_VIOLATION_NOTICE_TYPE_1_WITH_OWNER_FORMAT" = "The media has been disabled due to a copyright claim by %1$@.";
@@ -1056,6 +1052,7 @@
 "FLAGGED_TWEETS_APPEAL_WARNING_ACTION_LABEL" = "Appeal this warning";
 "FLAGGED_TWEETS_APPEAL_WARNING_WEBVIEW_TITLE" = "Appeal this warning";
 "FLEETS_ACTION_CONFIGURE_SPORTS_LABEL" = "Configure";
+"FLEETS_ACTION_GO_TO_HOST_LABEL_FORMAT" = "Go to %@";
 "FLEETS_ACTION_HIDE_EVENT_LABEL" = "Hide this event";
 "FLEETS_ACTION_HIDE_GAME_LABEL" = "Hide this game";
 "FLEETS_ACTION_HIDE_LIVE_VIDEO_LABEL" = "Hide this Live Video";
@@ -2515,6 +2512,7 @@
 "TAB_NON_NUMERIC_ITEM_ACCESSIBILITY_VALUE" = "New items.";
 "TAB_NOTIFICATIONS_LABEL" = "Notifications";
 "TAB_PROFILE_LABEL" = "Profile";
+"TAB_VIDEO_LABEL" = "Video";
 "TAB_VOICE_LABEL" = "Spaces";
 "TAGGING_DISABLED_TEXT" = "%@ can’t be tagged in photos.";
 "TAGGING_TEXT_TAGGED_USER_AND_MANY_OTHER_USERS_FORMAT" = "%1$@ and %2$@ others";
@@ -2824,7 +2822,6 @@
 "VIDEO_EDITOR_EDUCATION_TRAY_TITLE" = "Edit your videos right on X";
 "VIDEO_END_SCREEN_DISCOVER_MORE_VIDEOS_LABEL" = "Discover more videos";
 "VIDEO_END_SCREEN_WATCH_AGAIN_LABEL" = "Watch again";
-"VIDEO_LIBRARY_PICKER_LOAD_FAILED_TOAST" = "This video couldn’t be loaded. Try again.";
 "VIDEO_SETTINGS_AIRPLAY_AND_BLUETOOTH" = "Airplay & Bluetooth";
 "VIDEO_SETTINGS_AUTO_ADVANCE_TITLE" = "Auto-advance";
 "VIDEO_SETTINGS_CAPTIONS_TITLE" = "Captions";
