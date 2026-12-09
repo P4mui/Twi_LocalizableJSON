@@ -1606,6 +1606,17 @@
 "NFL_PLAYERS_COUNT_LABEL" = "Players";
 "NFL_PLAYER_COUNT_LABEL" = "Player";
 "NOTIFICATION_INSTRUCTIONS_HEADER_SECURITY_SECTION" = "Notifications are currently turned off for your X app. Please turn them on to be notified when new login requests are made.";
+"NOTIFICATION_REPERMISSION_FOLLOW_ALERT_MESSAGE" = "Turn on notifications to know when people follow you back, reply to you or message you.";
+"NOTIFICATION_REPERMISSION_FOLLOW_ALERT_TITLE" = "Stay in the loop";
+"NOTIFICATION_REPERMISSION_MISSED_MESSAGE_ALERT_MESSAGE" = "Turn on notifications to know when someone sends you a message.";
+"NOTIFICATION_REPERMISSION_MISSED_MESSAGE_ALERT_TITLE" = "Don’t miss messages";
+"NOTIFICATION_REPERMISSION_MISSED_REPLY_ALERT_MESSAGE" = "Turn on notifications to know when people reply to you or mention you.";
+"NOTIFICATION_REPERMISSION_MISSED_REPLY_ALERT_TITLE" = "Don’t miss replies";
+"NOTIFICATION_REPERMISSION_NOT_NOW_BUTTON_TITLE" = "Not now";
+"NOTIFICATION_REPERMISSION_OPEN_SETTINGS_BUTTON_TITLE" = "Open settings";
+"NOTIFICATION_REPERMISSION_POST_NOTIFICATIONS_ALERT_MESSAGE" = "Notifications are off for X on this device, so post notifications can’t reach you.";
+"NOTIFICATION_REPERMISSION_POST_NOTIFICATIONS_ALERT_TITLE" = "Turn on notifications";
+"NOTIFICATION_REPERMISSION_TURN_ON_BUTTON_TITLE" = "Turn on";
 "NOT_INTERESTED_IN_THIS_AD_ACTION_LABEL" = "Not interested in this ad";
 "NOT_INTERESTED_IN_THIS_LABEL" = "Not interested in this";
 "NOT_INTERESTED_LABEL" = "Not interested";

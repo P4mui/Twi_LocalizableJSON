@@ -317,8 +317,8 @@
 "BRANDED_LIKES_PREVIEW_ERROR_SAMPLE_TWEET_FAILED_TEXT" = "Échec de l'affichage d'un exemple de post";
 "BRANDED_LIKES_PREVIEW_REDUCE_MOTION_WARNING_LABEL" = "Désactivez l\\'option Réduire les animations dans les réglages Accessibilité pour prévisualiser votre J'aime de marque.";
 "BRANDED_LIKES_PREVIEW_TWEET_PREVIEW_SECTION_TITLE" = "Aperçu du post";
-"BROADCAST_COHOSTS_ANSWER_FAILED_TOAST" = "Un problème est survenu. Réessayez.";
-"BROADCAST_COHOSTS_CAN_BRING_ON_AIR_TOAST_FORMAT" = "BROADCAST_COHOSTS_CAN_BRING_ON_AIR_TOAST_FORMAT";
+"BROADCAST_COHOSTS_ANSWER_FAILED_TOAST" = "Un erreur s'est produite. Réessayez.";
+"BROADCAST_COHOSTS_CAN_BRING_ON_AIR_TOAST_FORMAT" = "%@ peut maintenant vous faire passer à l'antenne";
 "BROADCAST_COHOSTS_FACES_ACCESSIBILITY_HINT" = "Affiche toutes les personnes en direct sur cette diffusion";
 "BROADCAST_COHOSTS_GUEST_HANDLE_FORMAT" = "%@ · Invité";
 "BROADCAST_COHOSTS_HOST_HANDLE_FORMAT" = "%@ · Hôte";
